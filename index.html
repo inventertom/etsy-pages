@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple App Page</title>
+    <meta name="description" content="Minimal public page for app registration." />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f8fb;
+        --text: #162033;
+        --muted: #667085;
+        --card: #ffffff;
+        --border: #e4e7ec;
+      }
+
+      html, body {
+        margin: 0;
+        min-height: 100%;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+
+      main {
+        width: min(560px, 100%);
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 40px 32px;
+        box-shadow: 0 10px 30px rgba(16, 24, 40, 0.06);
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 28px;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        line-height: 1.7;
+        font-size: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Application Page</h1>
+      <p>This page is intentionally minimal and serves as the public website URL for app registration.</p>
+    </main>
+  </body>
+</html>
